@@ -106,7 +106,7 @@ Rank 1: Aadi — Average: 88.33 — Grade: A
 
 **Aadi**
 B.Tech CSE (AI & Robotics) | Aspiring Space Tech Engineer
-[GitHub Profile](https://github.com/yourusername)
+[GitHub Profile](https://github.com/Aadishankar08)
 
 ---
 
