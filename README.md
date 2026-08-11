@@ -4,19 +4,19 @@ A Python-based command-line application to manage and analyze student grades acr
 
 ---
 
-## 📋 Features
+##  Features
 
-- ➕ Add multiple students with subject-wise marks
-- ❌ Remove a student by name
-- 📊 Display all students with their marks, average, and grade
-- 🏆 Find the class topper
-- 📈 Calculate the overall class average
-- 🥇 Rank all students by average
-- 💾 Auto-save and load data using JSON (data persists between sessions)
+- Add multiple students with subject-wise marks
+- Remove a student by name
+- Display all students with their marks, average, and grade
+- Find the class topper
+- Calculate the overall class average
+- Rank all students by average
+- Auto-save and load data using JSON (data persists between sessions)
 
 ---
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 student_grade_analyzer/
@@ -52,7 +52,7 @@ python student_grade_analyzer.py
 
 ---
 
-## 📊 Sample Output
+## Sample Output
 
 ```
 Enter name of the student: Aadi
@@ -78,7 +78,7 @@ Rank 1: Aadi — Average: 88.33 — Grade: A
 
 ---
 
-## 🧠 Concepts Used
+## Concepts Used
 
 | Concept | Usage |
 |---|---|
@@ -90,7 +90,7 @@ Rank 1: Aadi — Average: 88.33 — Grade: A
 
 ---
 
-## 🎓 Grading Scale
+## Grading Scale
 
 | Grade | Average |
 |---|---|
