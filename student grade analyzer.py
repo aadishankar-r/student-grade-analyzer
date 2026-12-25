@@ -22,12 +22,12 @@ class Student:
             return "F"
         
     def display(self):
-        print(f"name:{self.name}")
+        print(f"name: {self.name}")
         print("marks;")
         for sub,mark in self.marks.items():
-            print(f"{sub}:{mark}")
-        print(f"average:{self.average()}")
-        print(f"grade:{self.grade()}")
+            print(f"{sub} : {mark}")
+        print(f"average: {self.average()}")
+        print(f"grade: {self.grade()}")
 
 
 class Classroom:
@@ -116,18 +116,18 @@ def menu():
         choice = input("Enter choice: ")
         
         if choice == "1":
-            name=input("enter name of the student:")
+            name=input("enter name of the student: ")
             marks={}
-            n=int(input("enter the number of subjects:"))
+            n=int(input("enter the number of subjects: "))
             for i in range(n):
-                sub=input(f"enter subject {i+1} name")
-                m=int(input(f"enter marks of {sub}"))
+                sub=input(f"enter subject {i+1} name: ")
+                m=int(input(f"enter marks of {sub}: "))
                 marks[sub]=m
             classroom.add_student(Student(name,marks))
-            print(f"{name}added successfully")
+            print(f"{name}added successfully: ")
 
         elif choice == "2":
-            name=input("enter the nm=ame of the student to be removed")
+            name=input("enter the name of the student to be removed: ")
             classroom.remove_student(name)
             print(f"{name} removed successfully")
 
